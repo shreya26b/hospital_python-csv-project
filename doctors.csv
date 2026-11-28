@@ -1,0 +1,6 @@
+doctor_id,doctor_name,department,specialization,working_hours
+D0001,Dr. Anil Sharma,Cardiology,Heart Specialist,09:00-17:00
+D0002,Dr. Meera Iyer,Cardiology,Cardiac Surgeon,09:00-17:00
+D0003,Dr. Rohan Verma,General Medicine,Physician,09:00-17:00
+D0004,Dr. Kavita Singh,Orthopedics,Bone and Joint Specialist,09:00-17:00
+D0005,Dr. Sanjay Gupta,Pediatrics,Child Specialist,09:00-17:00

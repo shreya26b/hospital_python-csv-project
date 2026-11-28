@@ -1,0 +1,8 @@
+patient_id,name,age,gender,phone,address
+P0001,Aarav Mehta,45,Male,9811122334,"Sector 18, Noida"
+P0002,Shashwat,32,Male,7654321765,"H56, Gurugram"
+P0003,Drishti Rawat,45,Female,8456732100,"H34, Sector-5, Noida"
+P0004,Sunita Devi,67,Female,9976345601,"Knowledge Park II, Greater Noida"
+P0005,Kabir Singh,3,Male,9567120453,"Alpha 1, Greater Noida"
+P0006,Ananya Roy,28,Female,7346103489,"Sector 6, Noida"
+P0007,Rohit Kumar,52,Male,7812400653,"Pari Chowk, Greater Noida"

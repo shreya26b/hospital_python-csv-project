@@ -1,0 +1,6 @@
+appointment_id,patient_id,doctor_id,date,slot,priority_score,priority_level,status
+A1,P0001,D0003,30-11-2026,11:00,40,Medium,cancelled
+A2,P0003,D0004,05-12-2026,15:00,10,Low,completed
+A3,P0006,D0001,26-11-2026,12:00,40,Medium,cancelled
+A4,P0004,D0003,30-11-2026,17:00,30,Low,booked
+A5,P0007,D0001,27-11-2026,14:00,65,High,booked
